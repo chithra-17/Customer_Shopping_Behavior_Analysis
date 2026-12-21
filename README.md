@@ -1,10 +1,10 @@
 # Customer_Shopping_Behavior_Analysis
 
-1. Project Overview
+1. Project Overview :
 This project analyzes customer shopping behavior to understand purchasing patterns, product preferences, and customer trends. The objective is to extract meaningful business insights from customer shopping data using Python and SQL.
 
 
-2. Tools & Technologies
+2. Tools & Technologies :
 Python
 Pandas
 NumPy
@@ -13,7 +13,7 @@ SQL
 Data Visualization
 
 
-3. Project Files
+3. Project Files :
 "Analysis.py" –> Python data analysis and cleaning.
 "Sql_Analysis.sql" –> SQL queries and analysis.
 "customer_shopping_behavior.csv" –> Original dataset.
@@ -23,7 +23,7 @@ Data Visualization
 "Customer-Shopping-Behavior-Analysis-PPT.pptx" –> Project presentation.
 
 
-4. Project Workflow
+4. Project Workflow :
 Dataset exploration.
 Data cleaning and preprocessing using Python.
 Data analysis using SQL.
@@ -32,7 +32,7 @@ Creating a dashboard to present business insights.
 Documenting the findings.
 
 
-5. Key Objectives
+5. Key Objectives :
 Understand customer purchasing behavior.
 Analyze product preferences.
 Identify customer trends.
